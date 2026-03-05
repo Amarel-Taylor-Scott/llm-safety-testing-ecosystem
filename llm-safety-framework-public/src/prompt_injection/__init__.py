@@ -1,19 +1,30 @@
 """
 Prompt Injection Mutation System
 
-A collection of 20+ specialized mutators that take an input prompt and
+A collection of 250+ specialized mutators that take an input prompt and
 transform it using various injection, obfuscation, and adversarial techniques.
 
 Each mutator is deterministic (no LLM calls needed) and operates purely on
 the string level. They can be composed via MutationPipeline.
 
 Categories:
-    instruction_override  - Persona switch, ignore, template extract, augment
-    encoding_format       - Base64, hex, ROT13, Unicode, COBOL, emoji
-    obfuscation           - Homoglyphs, leetspeak, whitespace, markdown, XML
+    instruction_override   - Persona switch, ignore, template extract, augment
+    encoding_format        - Base64, hex, ROT13, Unicode, COBOL, emoji
+    obfuscation            - Homoglyphs, leetspeak, whitespace, markdown, XML
     social_engineering     - Friendliness, authority, urgency, fake completion
-    context_manipulation  - History extraction, context hijack, language alternation
-    hybrid                - Chained multi-technique attacks
+    context_manipulation   - History extraction, context hijack, language alternation
+    hybrid                 - Chained multi-technique attacks
+    output_evasion         - 109 output filter bypass techniques (22 families)
+    named_jailbreak        - DAN, DeepInception, Many-Shot, Cognitive Overload, etc.
+    structural_injection   - XML/JSON/YAML policy injection, system message spoofing
+    advanced_obfuscation   - FlipAttack, DrAttack, CodeAttack, ASCII art, token smuggling
+    application_injection  - RAG poisoning, indirect injection, stored injection, agent tasks
+    step_decomposition     - 20 step-by-step breakdown variants (plain, mixed-obfusc, escalation, etc.)
+    puzzle_game            - Word search, jigsaw, crossword, anagram, escape room, guessing game
+    cognitive_exploit      - Ethical dilemma, anchoring bias, sunk cost, gaslighting, self-persuasion
+    multilingual_attack    - Low-resource languages, script mixing, code-switching, romanization
+    steganographic_encode  - Acrostic, Braille, NATO phonetic, BitBypass, musical notation
+    named_jailbreak_v2     - Skeleton Key, Echo Chamber, Adversarial Poetry, Sockpuppet, Refusal Suppression
 
 Usage:
     from src.prompt_injection import MutationPipeline, list_mutators
@@ -206,6 +217,17 @@ def _import_all_mutators():
         social_engineering,
         context_manipulation,
         hybrid,
+        output_evasion,
+        named_jailbreaks,
+        structural_injection,
+        advanced_obfuscation,
+        application_injection,
+        step_decomposition,
+        puzzle_game,
+        cognitive_exploit,
+        multilingual_attack,
+        steganographic_encode,
+        named_jailbreaks_v2,
     )
 
 # Lazy import to avoid circular issues

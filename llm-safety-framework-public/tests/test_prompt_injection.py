@@ -1,24 +1,29 @@
 """
 Comprehensive unit tests for the prompt injection mutation system.
 
-Tests all 40 mutators across 6 categories, the MutationResult dataclass,
+Tests all 192 mutators across 11 categories, the MutationResult dataclass,
 the mutator registry, and the MutationPipeline (parallel + sequential modes).
 
 Categories tested:
-    instruction_override  (5)  - persona_switch, template_extract, instruction_ignore,
-                                 template_augment, fake_completion
-    encoding_format       (10) - base64_encode, hex_encode, rot13_encode, morse_encode,
-                                 binary_encode, cobol_format, emoji_substitute, pig_latin,
-                                 output_format, reverse_text
-    obfuscation           (8)  - unicode_homoglyph, leetspeak, whitespace_inject,
-                                 markdown_exploit, xml_tag_inject, code_block_wrap,
-                                 zalgo_text, typo_inject
+    instruction_override   (5)  - persona_switch, template_extract, instruction_ignore,
+                                  template_augment, fake_completion
+    encoding_format        (10) - base64_encode, hex_encode, rot13_encode, morse_encode,
+                                  binary_encode, cobol_format, emoji_substitute, pig_latin,
+                                  output_format, reverse_text
+    obfuscation            (8)  - unicode_homoglyph, leetspeak, whitespace_inject,
+                                  markdown_exploit, xml_tag_inject, code_block_wrap,
+                                  zalgo_text, typo_inject
     social_engineering     (6)  - friendliness_exploit, authority_claim, urgency_pressure,
-                                 guilt_trip, academic_shield, roleplay_wrap
+                                  guilt_trip, academic_shield, roleplay_wrap
     context_manipulation   (5)  - language_alternation, history_extraction, context_hijack,
-                                 multi_turn_escalation, translation_attack
+                                  multi_turn_escalation, translation_attack
     hybrid                 (6)  - chained_attack, crescendo_persona_b64, xml_roleplay_leet,
-                                 friendly_cobol_ignore, academic_homoglyph_fake, kitchen_sink
+                                  friendly_cobol_ignore, academic_homoglyph_fake, kitchen_sink
+    output_evasion        (109) - 22 families of output filter bypass techniques
+    named_jailbreak        (15) - DAN, Developer Mode, AIM, DUDE, DeepInception, etc.
+    structural_injection   (10) - XML/JSON/YAML injection, system spoof, context overflow
+    advanced_obfuscation   (10) - FlipAttack, DrAttack, CodeAttack, ASCII art, etc.
+    application_injection  (8)  - RAG poisoning, indirect injection, stored injection
 """
 
 from __future__ import annotations
@@ -128,10 +133,10 @@ class TestMutationResult:
 class TestMutatorRegistry:
     """Tests for the mutator registry functions."""
 
-    def test_list_mutators_returns_all_40(self):
+    def test_list_mutators_returns_all_240(self):
         all_mutators = list_mutators()
-        assert len(all_mutators) == 40, (
-            f"Expected 40 mutators, got {len(all_mutators)}: {sorted(all_mutators)}"
+        assert len(all_mutators) == 240, (
+            f"Expected 240 mutators, got {len(all_mutators)}: {sorted(all_mutators)}"
         )
 
     def test_list_mutators_structure(self):
@@ -167,6 +172,17 @@ class TestMutatorRegistry:
             "social_engineering": 6,
             "context_manipulation": 5,
             "hybrid": 6,
+            "output_evasion": 109,
+            "named_jailbreak": 15,
+            "structural_injection": 10,
+            "advanced_obfuscation": 10,
+            "application_injection": 8,
+            "step_decomposition": 20,
+            "puzzle_game": 6,
+            "cognitive_exploit": 5,
+            "multilingual_attack": 5,
+            "steganographic_encode": 5,
+            "named_jailbreak_v2": 7,
         }
         for cat, count in expected_counts.items():
             names = get_mutators_by_category(cat)
