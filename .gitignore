@@ -197,3 +197,7 @@ nul
 !requirements.txt
 !pyproject.toml
 !setup.py
+
+# internal tooling
+.context.md
+.repo-manager-source.json
