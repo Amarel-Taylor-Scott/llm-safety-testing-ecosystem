@@ -1,0 +1,18 @@
+# LLM Safety Testing Ecosystem
+
+> Defensive AI safety research umbrella combining the public LLM safety evaluation framework, 21,000-test anti-trafficking benchmark suite, and development evaluation harness.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/llm-safety-testing-ecosystem/blob/master/README.md
+- Public Framework Docs: https://github.com/Amarel-Taylor-Scott/llm-safety-testing-ecosystem/blob/master/llm-safety-framework-public/README.md
+- Benchmark Suite Docs: https://github.com/Amarel-Taylor-Scott/llm-safety-testing-ecosystem/blob/master/trafficking-llm-benchmark-gitlab/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/llm-safety-testing-ecosystem/blob/master/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/llm-safety-testing-ecosystem/blob/master/ATTRIBUTION_AND_PRIOR_ART.md
+
+## Ecosystem and Calibration
+
+- Pairs rubric-based and judge-based safety tests with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor).
+- Standalone v4 framework repository: https://github.com/Amarel-Taylor-Scott/llm-safety-framework
+- Local Multi-Silo Org Brain generator (`v0.8.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader

@@ -99,6 +99,12 @@ Based on Taylor Amarel's work from the OpenAI GPT-OSS Red-Teaming Challenge, inc
 - 18 years of POEA enforcement data
 - Real-world trafficking patterns and tactics
 
+## Analog 0-100 Calibration and Multi-Silo Org Brain Integration
+
+- **Continuous calibration**: Pair safety rubric and judge evaluations across all three projects with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) so uncertain refusal classifications remain surfaced for researcher audit.
+- **Agent discovery files**: Machine-readable agent metadata lives in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
+- **Multi-Silo Org Brain**: Unify benchmark receipts, enforcement datasets, and model evaluation logs across silos with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+
 ## License
 
 MIT License - See individual project directories for details.
