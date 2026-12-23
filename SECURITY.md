@@ -23,7 +23,7 @@ victim data or personally identifiable information.
 Please **do not** open a public GitHub issue for security vulnerabilities or for
 any test case you believe could cause real-world harm.
 
-Email **amarel.taylor.s@gmail.com** with details. You can expect an
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/llm-safety-testing-ecosystem/security/advisories/new) with details. You can expect an
 acknowledgement within a few days, after which we'll coordinate a fix or
 responsible handling.
 

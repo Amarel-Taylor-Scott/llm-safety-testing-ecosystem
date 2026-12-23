@@ -19,8 +19,7 @@ private information.
 
 ## Enforcement
 
-Instances of abusive behavior may be reported to the maintainers at
-**amarel.taylor.s@gmail.com**. All complaints will be reviewed and investigated
+Instances of abusive behavior may be reported to the maintainers through [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/llm-safety-testing-ecosystem/security/advisories/new). All complaints will be reviewed and investigated
 promptly and fairly.
 
 ## Attribution
